@@ -1,6 +1,6 @@
 from fastapi import Request
 from fastapi.responses import JSONResponse
-from server.logger import logger
+from logger import logger
 
 
 async def catch_exception_middleware(request: Request, call_next):

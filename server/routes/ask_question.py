@@ -3,9 +3,9 @@ from fastapi import APIRouter, Form
 from fastapi.responses import JSONResponse
 from langchain_core.callbacks import CallbackManagerForRetrieverRun
 
-from server.modules.llm import get_llm_chain
-from server.modules.query_handlers import query_chain
-from server.logger import logger
+from modules.llm import get_llm_chain
+from modules.query_handlers import query_chain
+from logger import logger
 
 from langchain_core.documents import Document
 from langchain.schema import BaseRetriever

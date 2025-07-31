@@ -1,8 +1,8 @@
 from fastapi import APIRouter, UploadFile, File
 from typing import List
-from server.modules.load_vectorstore import load_vectorstore
+from modules.load_vectorstore import load_vectorstore
 from fastapi.responses import JSONResponse
-from server.logger import logger
+from logger import logger
 
 router = APIRouter()
 
